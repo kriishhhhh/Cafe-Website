@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" role="img" aria-labelledby="title">
+  <title id="title">Coffee cup illustration placeholder</title>
+  <rect width="520" height="360" fill="#d8c5a9"/>
+  <circle cx="87" cy="67" r="66" fill="#e9dbc4"/>
+  <path d="M87 3v128M23 67h128" stroke="#c1b196" stroke-width="5"/>
+  <ellipse cx="265" cy="231" rx="176" ry="44" fill="#eee5d5"/>
+  <path d="M137 126h235l-24 154c-9 54-177 54-186 0Z" fill="#fbf8ef"/>
+  <ellipse cx="254" cy="127" rx="117" ry="32" fill="#80503b"/>
+  <path d="M372 156c99-20 92 111-5 103" fill="none" stroke="#fbf8ef" stroke-width="25"/>
+  <path d="M224 121c-43-31 16-40-7-68M262 121c-25-37 35-39 7-70M298 121c-26-33 29-39 10-63" fill="none" stroke="#fff9ee" stroke-width="5" stroke-linecap="round"/>
+  <text x="25" y="336" fill="#695743" font-family="Georgia,serif" font-size="15" font-style="italic">replace with a cafe photo</text>
+</svg>

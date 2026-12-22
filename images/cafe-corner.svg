@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 580" role="img" aria-labelledby="title">
+  <title id="title">Cozy cafe corner illustration placeholder</title>
+  <rect width="720" height="580" fill="#c7d0bc"/>
+  <rect y="391" width="720" height="189" fill="#b98c67"/>
+  <rect x="46" y="43" width="285" height="340" rx="3" fill="#f5ecd9"/>
+  <path d="M188 43v340M46 208h285" stroke="#a99b83" stroke-width="9"/>
+  <rect x="57" y="54" width="263" height="318" fill="#cad2ba" opacity=".72"/>
+  <path d="M370 349c6-110 104-153 205-115 37 15 71 42 91 84v106H370Z" fill="#78856b"/>
+  <path d="M393 365c35-66 89-92 150-75 38 11 67 33 90 76v55H393Z" fill="#929d7d"/>
+  <rect x="384" y="416" width="300" height="29" rx="12" fill="#534638"/>
+  <path d="M410 445v92M652 445v92" stroke="#534638" stroke-width="13"/>
+  <rect x="100" y="348" width="180" height="18" rx="4" fill="#7e573e"/>
+  <path d="M120 366v122M260 366v122" stroke="#7e573e" stroke-width="9"/>
+  <path d="M523 349c-10-82 18-138 73-191 13 61 3 126-44 177M575 353c5-93 53-148 115-168-3 72-37 135-106 178M563 356c-36-85-26-151 10-214 32 59 42 126 8 203" fill="#596b50"/>
+  <path d="M551 353h31v61h-31z" fill="#c47759"/>
+  <text x="28" y="556" fill="#695743" font-family="Georgia,serif" font-size="16" font-style="italic">replace with a cafe photo</text>
+</svg>

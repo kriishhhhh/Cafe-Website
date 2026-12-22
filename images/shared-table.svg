@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" role="img" aria-labelledby="title">
+  <title id="title">Vegetarian cafe spread illustration placeholder</title>
+  <rect width="520" height="360" fill="#c3cdb5"/>
+  <rect x="0" y="243" width="520" height="117" fill="#b98b69"/>
+  <ellipse cx="248" cy="234" rx="190" ry="77" fill="#f6efe0"/>
+  <ellipse cx="248" cy="230" rx="154" ry="55" fill="#e4d5bb"/>
+  <path d="M138 222c22-50 69-69 116-38 43-40 96-20 111 26-35 46-165 65-227 12Z" fill="#728163"/>
+  <circle cx="180" cy="205" r="21" fill="#d28a5d"/>
+  <circle cx="256" cy="221" r="22" fill="#dbad6d"/>
+  <circle cx="320" cy="198" r="18" fill="#ba6950"/>
+  <path d="M215 196c17-17 36-19 55-7M274 253c21-15 47-16 70-5M148 239c24-13 44-11 60 6" fill="none" stroke="#c6d09b" stroke-width="7" stroke-linecap="round"/>
+  <path d="M67 98h90l-8 71c-3 23-68 23-72 0Z" fill="#f9f4e8"/>
+  <ellipse cx="112" cy="99" rx="45" ry="14" fill="#775039"/>
+  <path d="M157 111c40-10 38 40-2 37" fill="none" stroke="#f9f4e8" stroke-width="11"/>
+  <text x="20" y="340" fill="#695743" font-family="Georgia,serif" font-size="15" font-style="italic">replace with a cafe photo</text>
+</svg>
